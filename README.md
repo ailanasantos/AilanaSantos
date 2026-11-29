@@ -6,7 +6,7 @@
 <!-- Texto digitando -->
 <p align="center">
   <a href="https://github.com/ailanasantos">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=800&color=FF79C6&center=true&vCenter=true&width=600&lines=Ol%C3%A1!+Eu+sou+a+Ailana+%F0%9F%91%8B;Desenvolvedora+back-end+em+forma%C3%A7%C3%A3o;C%23+%2B+ASP.NET+Core+%2B+SQL+Server;Criando+solu%C3%A7%C3%B5es+que+facilitam+a+vida+%F0%9F%92%9C" alt="Texto digitando" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=800&color=FF79C6&center=true&vCenter=true&width=600&lines=Ol%C3%A1!+Eu+sou+a+Ailana+%F0%9F%91%8B;Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o+%F0%9F%8E%93;Explorando+linguagens+e+tecnologias+%F0%9F%9A%80;Criando+solu%C3%A7%C3%B5es+que+facilitam+a+vida+%F0%9F%92%9C" alt="Texto digitando" />
   </a>
 </p>
 
